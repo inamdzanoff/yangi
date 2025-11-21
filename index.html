@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men haqimda</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+            color: #333;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header h2 {
+            margin: 5px 0 0;
+            font-weight: normal;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 180px;
+            border-radius: 50%;
+            border: 4px solid #4CAF50;
+            transition: transform 0.3s;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.1);
+        }
+
+        h2.section-title {
+            color: #4CAF50;
+            margin-top: 40px;
+        }
+
+        p {
+            line-height: 1.6;
+            margin: 10px 0;
+        }
+
+        .contacts a {
+            color: #4CAF50;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contacts a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+
+        /* Button style */
+        .btn {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 25px;
+            margin: 15px 5px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Salom, men Sarvar!</h1>
+        <h2>Web dasturchi & Texnologiya ixlosmandi</h2>
+    </header>
+    <main>
+        <img class="profile-img" src="https://via.placeholder.com/180" alt="Sarvar rasmim">
+        <p>Men web dasturlash, Python va AI bilan shug‘ullanaman. Ushbu sayt orqali mening qiziqishlarim, ishlagan loyihalarim va kontaktlarim bilan tanishishingiz mumkin.</p>
+
+        <h2 class="section-title">Mening loyihalarim</h2>
+        <p>Hozircha kichik web loyihalar ustida ishlayapman, keyinchalik katta loyihalarni ham namoyish qilaman.</p>
+        <button class="btn" onclick="alert('Loyihalar bo‘limi tez orada qo‘shiladi!')">Batafsil</button>
+
+        <h2 class="section-title">Kontaktlarim</h2>
+        <div class="contacts">
+            <p>Email: <a href="mailto:sarvarjoninomjonov@gmail.com">sarvarjoninomjonov@gmail.com</a></p>
+            <p>Telegram: <a href="https://t.me/sarvarbek_inomjonov1">t.me/sarvarbek_inomjonov1</a></p>
+        </div>
+    </main>
+    <footer>
+        &copy; 2025 Sarvar. Barcha huquqlar himoyalangan.
+    </footer>
+</body>
+</html>
